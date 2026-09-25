@@ -1,0 +1,9 @@
+{
+  "jupyter-lite-schema-version": 0,
+  "jupyter-config-data": {
+    "appName": "ゼミ",
+    "contentsStorageName": "seminar-contents",
+    "settingsStorageName": "seminar-settings",
+    "workspacesStorageName": "seminar-workspaces"
+  }
+}
