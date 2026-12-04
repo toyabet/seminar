@@ -5,6 +5,10 @@
 - [JupyterLite を開く](https://toyabet.github.io/seminar/lab/index.html)
 - [はじめに：使い方と実行確認](https://toyabet.github.io/seminar/lab/index.html?path=00_start.ipynb)
 
+## 教材
+
+- [トミー・ジョン手術のロジスティック回帰](https://toyabet.github.io/seminar/lab/index.html?path=tommy_john_logit.ipynb)（データは `tommy_john.csv`）
+
 ## 使い方
 
 1. ノートブックを開き、カーネルに「Python (Pyodide)」を選びます。初回の読み込みには通信と時間が必要です。
